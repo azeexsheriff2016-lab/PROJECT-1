@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\15df55b5106a43f7\\1cdd0e27-4859-406b-be44-cad1c2c7e8e8\\scratchpad\\serve.js",
+        "C:\\Users\\user\\Documents\\PROJECT 1",
+        "5173"
+      ],
+      "port": 5173
+    }
+  ]
+}
